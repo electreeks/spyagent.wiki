@@ -20,7 +20,7 @@ Open the terminal on your pc/Mac and do following steps:
 
 **2. Change into the project folder**
 
-`cd path-to-your-project/ElectreeksTool`
+`cd path-to-your-project/spyagent/ElectreeksTool`
 
 ***
 
