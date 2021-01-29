@@ -17,14 +17,17 @@ Open the terminal on you pc/Mac and do following steps:
 
 `cd path-to-your-project/ElectreeksTool`
 
-3. Install dependencies or activate the included virtual environment
+3. Install dependencies using pip 
 
-Install dependencies
+be sure that **pip** and **python** is installed and up-to-date.
 
+`pip install django==3.1.2 numpy opencv-python`
 
-OR simply activate the virtual environment
+Testet with following releases:
+python 3.8 / 3.9
+Django 3.1.x 
+OpenCV-Python 4.4.x
 
-``
 
 4. Create a live streaming / get http live-streaming-url - i.e. with a Raspberry Pi and a RPi Camera
 
