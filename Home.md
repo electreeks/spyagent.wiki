@@ -1,3 +1,5 @@
+![electreeks-logo](https://electreeks.de/raspberry-pi-kamera-installieren-anschliessen/logo_100x100_electreeks_rework/ ‎)
+
 # Welcome to Electreeks SpyAgent!
 
 A simple tool for object recognition with about 90 different object-classes.
