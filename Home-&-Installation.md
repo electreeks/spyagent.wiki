@@ -11,21 +11,21 @@ A simple tool for object recognition using http livestream urls (i.e. of your Pi
 
 Open the terminal on you pc/Mac and do following steps:
 
-1. Clone the repo
+**1. Clone the repo**
 
 `git clone https://github.com/electreeks/spyagent.git`
 
 ***
 
 
-2. Change into the project folder
+**2. Change into the project folder**
 
 `cd path-to-your-project/ElectreeksTool`
 
 ***
 
 
-3. Install dependencies using pip 
+**3. Install dependencies using pip **
 
 be sure that **pip** and **python** is installed and up-to-date.
 
@@ -39,7 +39,7 @@ OpenCV-Python 4.4.x
 ***
 
 
-4. Create a live streaming / get http live-streaming-url - i.e. with a Raspberry Pi and a RPi Camera
+**4. Create a live streaming / get http live-streaming-url - i.e. with a Raspberry Pi and a RPi Camera**
 
 
 To create a live stream on your raspberry pi you can use MotionEyeOS, MJPG-Streamer, Motion ... to serve a http video stream.
@@ -67,7 +67,7 @@ http://ip-of-your-pi:8000/?action=stream
 ***
 
 
-5. Start the Electreeks SpyAgent-Server in the project folder.
+**5. Start the Electreeks SpyAgent-Server in the project folder.**
 
 `python3 manage.py runserver`
 
@@ -77,7 +77,7 @@ Your server should now running!
 ***
 
 
-6. Open 127.0.0.1:8000 / localhost:8000 in your browser
+**6. Open 127.0.0.1:8000 / localhost:8000 in your browser**
 
 If everything went well you'll see your stream with the object tracking.
 
