@@ -27,7 +27,7 @@ Open the terminal on your pc/Mac and do following steps:
 
 **3. Install dependencies using pip**
 
-be sure that **pip** and **python** is installed and up-to-date.
+Make sure that **pip** and **python** is installed and up-to-date.
 
 `pip install django==3.1.2 numpy opencv-python`
 
