@@ -4,15 +4,27 @@ A simple tool for object recognition with about 90 different object-classes.
 
 1. Start your App - 2. Enter a http streaming url - 3. Start object tracking by calling localhost:8000
 
-Installation
+
+## Installation
 
 Open the terminal on you pc/Mac and do following steps:
 
 1. Clone the repo
 
+`git clone https://github.com/electreeks/electreeks-spy-agent.git`
+
 2. Change into the project folder
 
+`cd path-to-your-project/ElectreeksTool`
+
 3. Install dependencies or activate the included virtual environment
+
+Install dependencies
+
+
+OR simply activate the virtual environment
+
+``
 
 4. Create a live streaming / get http live-streaming-url - i.e. with a Raspberry Pi and a RPi Camera
 
