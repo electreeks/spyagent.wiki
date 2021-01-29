@@ -20,6 +20,9 @@ Open the terminal on you pc/Mac and do following steps:
 
 `cd path-to-your-project/ElectreeksTool`
 
+***
+
+
 3. Install dependencies using pip 
 
 be sure that **pip** and **python** is installed and up-to-date.
@@ -31,8 +34,25 @@ python 3.8 / 3.9
 Django 3.1.x 
 OpenCV-Python 4.4.x
 
+***
+
 
 4. Create a live streaming / get http live-streaming-url - i.e. with a Raspberry Pi and a RPi Camera
+
+To create a live stream on your raspberry pi you can use MotionEyeOS, MJPG-Streamer, Motion ... to serve a http video stream.
+
+**MotionEyeOS**
+Check out our website to find the instructions for MotionEyeOS:
+For English men. You may use the translation service of your browser 😉.
+
+[Tutorial MotionEyeOS on Electreeks.de](https://electreeks.de/project/ueberwachungskamera-mit-motioneyeos/)
+
+The default streaming-url of MotionEyeOS you finally have to enter in the tool is:
+http://ip-of-your-pi:8081
+
+
+**MJPG-Streamer**
+Check out the MJPG-Streamer GitHub Repo to find the instructions to set up a https stream.
 
 5. Start the Electreeks SpyAgent-Server in the project folder.
 
