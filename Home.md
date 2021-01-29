@@ -31,7 +31,7 @@ Make sure that **pip** and **python** is installed and up-to-date.
 
 `pip install django==3.1.2 numpy opencv-python`
 
-Testet with following releases:
+Tested with following releases yet:
 * python 3.8 / 3.9
 * Django 3.1.x
 * OpenCV-Python 4.4.x
