@@ -39,9 +39,11 @@ OpenCV-Python 4.4.x
 
 4. Create a live streaming / get http live-streaming-url - i.e. with a Raspberry Pi and a RPi Camera
 
+
 To create a live stream on your raspberry pi you can use MotionEyeOS, MJPG-Streamer, Motion ... to serve a http video stream.
 
 **MotionEyeOS**
+
 Check out our website to find the instructions for MotionEyeOS:
 For English men. You may use the translation service of your browser 😉.
 
@@ -57,7 +59,8 @@ Check out the MJPG-Streamer GitHub Repo to find the instructions to set up a htt
 
 [https://github.com/jacksonliam/mjpg-streamer](https://github.com/jacksonliam/mjpg-streamer)
 
-default 
+default streaming url:
+http://ip-of-your-pi:8000/?action=stream
 
 ***
 
