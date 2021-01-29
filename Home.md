@@ -9,7 +9,7 @@ A simple tool for object recognition using http livestream urls (i.e. of your Pi
 
 ## Installation
 
-Open the terminal on you pc/Mac and do following steps:
+Open the terminal on your pc/Mac and do following steps:
 
 **1. Clone the repo**
 
