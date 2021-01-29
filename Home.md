@@ -2,7 +2,7 @@
 
 # Welcome to Electreeks SpyAgent!
 
-A simple tool for object recognition using http livestream urls (i.e. of your Pi) with about 90 different object-classes. 
+A simple tool for object recognition using http livestreams (i.e. of your Pi) with about 90 different object-classes. 
 
 1. Start your App - 2. Enter a http streaming url - 3. Start object tracking by calling localhost:8000
 
