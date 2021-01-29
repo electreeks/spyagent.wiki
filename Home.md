@@ -11,7 +11,7 @@ Open the terminal on you pc/Mac and do following steps:
 
 1. Clone the repo
 
-`git clone https://github.com/electreeks/electreeks-spy-agent.git`
+`git clone https://github.com/electreeks/spyagent.git`
 
 ***
 
