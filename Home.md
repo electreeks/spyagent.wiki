@@ -47,16 +47,37 @@ For English men. You may use the translation service of your browser 😉.
 
 [Tutorial MotionEyeOS on Electreeks.de](https://electreeks.de/project/ueberwachungskamera-mit-motioneyeos/)
 
-The default streaming-url of MotionEyeOS you finally have to enter in the tool is:
+The default streaming-url of MotionEyeOS:
 http://ip-of-your-pi:8081
 
 
 **MJPG-Streamer**
+
 Check out the MJPG-Streamer GitHub Repo to find the instructions to set up a https stream.
+
+[https://github.com/jacksonliam/mjpg-streamer](https://github.com/jacksonliam/mjpg-streamer)
+
+default 
+
+***
+
 
 5. Start the Electreeks SpyAgent-Server in the project folder.
 
+`python3 manage.py runserver`
+
+Enter the streaming url created above and press return.
+Your server should now running!
+
+***
+
+
 6. Open 127.0.0.1:8000 / localhost:8000 in your browser
+
+If everything went well you'll see your stream with the object tracking.
+
+Have fun!
+
 
  
 
