@@ -1,4 +1,4 @@
-![electreeks-logo](https://electreeks.de/raspberry-pi-kamera-installieren-anschliessen/logo_100x100_electreeks_rework/ ‎)
+![electreeks-logo](https://electreeks.de/wp-content/uploads/2019/03/Logo_100×100_Electreeks_rework.png)
 
 # Welcome to Electreeks SpyAgent!
 
