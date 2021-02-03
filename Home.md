@@ -6,6 +6,9 @@ A simple tool for object recognition using http livestreams (i.e. of your Pi) wi
 
 1. Start your App - 2. Enter a http streaming url - 3. Start object tracking by calling localhost:8000
 
+Anleitung in Deutsch:
+https://electreeks.de/project/spy-agent-bild-erkennung-objekterkennung-tool/
+
 
 ## Installation
 
