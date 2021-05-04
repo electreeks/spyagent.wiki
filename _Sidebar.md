@@ -1,5 +1,5 @@
 # Electreeks.de 
-## - let you Raspberry Pi see the world
+## - let your Raspberry Pi see the world
 ## All about raspberry pi camera from Electreeks
 
 [Shop](https://electreeks.de/shop/)
